@@ -1,0 +1,4 @@
+cd /home/ubuntu/seventeen-intro
+git remote add origin https://github.com/ptatoo0808/seventeen-intro.git
+git branch -M main
+git push -u origin main
